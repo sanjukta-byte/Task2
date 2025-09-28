@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A static, responsive Sanflix landing page built with HTML and CSS.">
+    <meta name="keywords" content="Sanflix, Netflix Clone, HTML, CSS, Responsive, Movies, Landing Page">
+    <meta name="author" content="Your Name">
+    <title>Sanflix</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://sdmntpraustraliaeast.oaiusercontent.com/files/00000000-0284-61fa-9a64-8e6a18a1100a/raw?se=2025-09-28T18%3A32%3A33Z&sp=r&sv=2024-08-04&sr=b&scid=c7ca0ad9-f70f-5bf6-ad09-4bf2167ef80e&skoid=5939c452-ea83-4420-b5b4-21182254a5d3&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-27T23%3A34%3A42Z&ske=2025-09-28T23%3A34%3A42Z&sks=b&skv=2024-08-04&sig=g6pa8EoawRvM/mFqbS6RFAItnDYF32fKCCONuzvZtgA%3D">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <!-- Sanflix Logo (custom text for demo) -->
+                <span class="sanflix-logo">SANFLIX</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Latest</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+            <div class="profile">
+                                                                <svg class="avatar" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <circle cx="18" cy="18" r="16" stroke="#fff" stroke-width="2" fill="#222" />
+                                                                    <ellipse cx="18" cy="14" rx="7" ry="7" fill="#fff" fill-opacity="0.9" />
+                                                                    <rect x="11" y="22" width="14" height="7" rx="3.5" fill="#fff" fill-opacity="0.9" />
+                                                                </svg>
+                                                                <select class="language-select" aria-label="Select Language">
+                                                                    <option value="en">English</option>
+                                                                    <option value="hi">Hindi</option>
+                                                                    <option value="bn">Bengali</option>
+                                                                    <option value="es">Spanish</option>
+                                                                    <option value="fr">French</option>
+                                                                </select>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="banner-content">
+            <h1>Unlimited movies, TV shows and more.</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <form class="banner-form">
+                <label for="email" class="banner-label">Ready to watch? Enter your email to create or restart your membership.</label>
+                <div class="banner-input-group">
+                    <input type="email" id="email" name="email" class="banner-input" placeholder="Email address" required>
+                    <button type="submit" class="btn-primary banner-btn">Get Started &gt;</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Movie Listings -->
+    <main class="main-content">
+        <!-- Movie Genres: Action -->
+        <section class="movie-row">
+            <h2>Action</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" alt="Wonder Woman 1984">
+                    <div class="movie-info"><h3>Wonder Woman 1984</h3></div>
+                    <div class="movie-hover-info">
+                        Title: Wonder Woman 1984<br>
+                        Year: 2020<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 31m<br>
+                        Summary: Wonder Woman faces the Soviet Union during the Cold War, confronting new enemies and personal challenges.
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg" alt="Mad Max: Fury Road">
+                        <div class="movie-info"><h3>Mad Max: Fury Road</h3></div>
+                        <div class="movie-hover-info">
+                            Title: Mad Max: Fury Road<br>
+                            Year: 2015<br>
+                            Rating: R<br>
+                            Duration: 2h<br>
+                            Summary: In a post-apocalyptic wasteland, Max and Furiosa join forces to escape a tyrant and find redemption.
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/b9uYMMbm87IBFOq59pppvkkkgNg.jpg" alt="John Wick">
+                    <div class="movie-info"><h3>John Wick</h3></div>
+                    <div class="movie-hover-info">
+                        Title: John Wick<br>
+                        Year: 2014<br>
+                        Rating: R<br>
+                        Duration: 1h 41m<br>
+                        Summary: An ex-hitman comes out of retirement to seek vengeance against the gangsters who wronged him.
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/wlfDxbGEsW58vGhFljKkcR5IxDj.jpg" alt="Extraction">
+                    <div class="movie-info"><h3>Extraction</h3></div>
+                    <div class="movie-hover-info">
+                        Title: Extraction<br>
+                        Year: 2020<br>
+                        Rating: R<br>
+                        Duration: 1h 57m<br>
+                        Summary: A black ops mercenary must rescue a crime lord's kidnapped son in Dhaka, facing betrayal and danger.
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.sonypictures.in/sites/india/files/2022-03/SPIDERMANNOWAYHOME_English(US)%20(1).jpg" alt="Spider-Man in his red and blue suit stands in the foreground with Doctor Strange behind him, both in heroic poses. Mechanical arms surround them in a cityscape that appears to be twisting and turning. The text at the top reads Marvel Studios Spider-Man No Way Home. The atmosphere is intense and action-packed, suggesting a dramatic and adventurous tone.">
+                    <div class="movie-info"><h3>Spider-Man: No Way Home</h3></div>
+                    <div class="movie-hover-info">
+                        Title: Spider-Man: No Way Home<br>
+                        Year: 2021<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 28m<br>
+                        Summary: Peter Parker asks Doctor Strange for help, unleashing the multiverse and facing villains from every universe.
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg" alt="Black Panther">
+                    <div class="movie-info"><h3>Black Panther</h3></div>
+                    <div class="movie-hover-info">
+                        Title: Black Panther<br>
+                        Year: 2018<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 14m<br>
+                        Summary: T'Challa returns to Wakanda as king, facing a powerful enemy and fighting for his people and legacy.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Animation -->
+        <section class="movie-row">
+            <h2>Animation</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg" alt="Soul">
+                    <div class="movie-info"><h3>Soul</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Soul</strong><br>
+                        Genre: Animation<br>
+                        Year: 2020<br>
+                        Rating: PG<br>
+                        Duration: 1h 40m<br>
+                        <span>A musician who has lost his passion for music is transported out of his body and must find his way back.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg" alt="Coco">
+                        <div class="movie-info"><h3>Coco</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Coco</strong><br>
+                            Genre: Animation<br>
+                            Year: 2017<br>
+                            Rating: PG<br>
+                            Duration: 1h 45m<br>
+                            <span>Young Miguel embarks on a journey to the Land of the Dead to discover his family's history and pursue his love of music.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/pjeMs3yqRmFL3giJy4PMXWZTTPa.jpg" alt="Frozen II">
+                    <div class="movie-info"><h3>Frozen II</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Frozen II</strong><br>
+                        Genre: Animation<br>
+                        Year: 2019<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Elsa, Anna, Kristoff, and Olaf set out on a journey to discover the origin of Elsa's powers.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg" alt="Onward">
+                    <div class="movie-info"><h3>Onward</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Onward</strong><br>
+                        Genre: Animation<br>
+                        Year: 2020<br>
+                        Rating: PG<br>
+                        Duration: 1h 42m<br>
+                        <span>Two teenage elf brothers embark on a quest to discover if there is still magic left in their world.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg" alt="Encanto">
+                    <div class="movie-info"><h3>Encanto</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Encanto</strong><br>
+                        Genre: Animation<br>
+                        Year: 2021<br>
+                        Rating: PG<br>
+                        Duration: 1h 42m<br>
+                        <span>Mirabel, the only ordinary member of her magical family, discovers she may be their last hope when their magic is in danger.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" alt="Toy Story 4">
+                    <div class="movie-info"><h3>Toy Story 4</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Toy Story 4</strong><br>
+                        Genre: Animation<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 1h 40m<br>
+                        <span>Woody, Buzz, and the gang embark on a road trip adventure with new toy Forky.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Drama -->
+        <section class="movie-row">
+            <h2>Drama</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg" alt="The Shawshank Redemption">
+                    <div class="movie-info"><h3>The Shawshank Redemption</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Shawshank Redemption</strong><br>
+                        Genre: Drama<br>
+                        Year: 1994<br>
+                        Rating: R<br>
+                        Duration: 2h 22m<br>
+                        <span>Andy Dufresne, a banker sentenced to life in Shawshank prison, forms a friendship with Red and finds hope in the darkest of places.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg" alt="Forrest Gump">
+                        <div class="movie-info"><h3>Forrest Gump</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Forrest Gump</strong><br>
+                            Genre: Drama<br>
+                            Year: 1994<br>
+                            Rating: PG-13<br>
+                            Duration: 2h 22m<br>
+                            <span>The story of Forrest Gump, a man with a low IQ, and his epic journey through life.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg" alt="The Irishman">
+                    <div class="movie-info"><h3>The Irishman</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Irishman</strong><br>
+                        Genre: Drama<br>
+                        Year: 2019<br>
+                        Rating: R<br>
+                        Duration: 3h 29m<br>
+                        <span>A mob hitman recalls his possible involvement with the slaying of Jimmy Hoffa.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker">
+                    <div class="movie-info"><h3>Joker</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Joker</strong><br>
+                        Genre: Drama<br>
+                        Year: 2019<br>
+                        Rating: R<br>
+                        Duration: 2h 2m<br>
+                        <span>Arthur Fleck, a failed comedian, descends into madness and becomes the infamous Joker.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2019/08/Marriage-Story-Adam-Driver-poster.jpg" alt="Marriage Story">
+                    <div class="movie-info"><h3>Marriage Story</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Marriage Story</strong><br>
+                        Genre: Drama<br>
+                        Year: 2019<br>
+                        Rating: R<br>
+                        Duration: 2h 17m<br>
+                        <span>An incisive and compassionate portrait of a marriage breaking up and a family staying together.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/2CAL2433ZeIihfX1Hb2139CX0pW.jpg" alt="The Pursuit of Happyness">
+                    <div class="movie-info"><h3>Dilwale Dulhaniya Le Jayenge</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Dilwale Dulhaniya Le Jayenge</strong><br>
+                        Genre: Drama<br>
+                        Year: 1995<br>
+                        Rating: PG<br>
+                        Duration: 3h 9m<br>
+                        <span>Raj and Simran meet on a trip to Europe and fall in love, but face family opposition in India.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Comedy -->
+        <section class="movie-row">
+            <h2>Comedy</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://webcache.elisaviihde.fi/images/elisa/7/8/29287/29287-1-cover-fi-1583149325.jpg" alt="Jumanji: The Next Level">
+                    <div class="movie-info"><h3>Jumanji: The Next Level</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Jumanji: The Next Level</strong><br>
+                        Genre: Adventure/Comedy<br>
+                        Year: 2019<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 3m<br>
+                        <span>The gang returns to Jumanji to rescue one of their own and face new challenges.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://www.themoviedb.org/t/p/original/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg" alt="Ferris Bueller's Day Off">
+                        <div class="movie-info"><h3>Ferris Bueller's Day Off</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Ferris Bueller's Day Off</strong><br>
+                            Genre: Comedy<br>
+                            Year: 1986<br>
+                            Rating: PG-13<br>
+                            Duration: 1h 43m<br>
+                            <span>Ferris Bueller skips school for a day of adventure in Chicago with his friends, outsmarting his principal at every turn.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://flxt.tmsimg.com/assets/p192248_p_v10_ap.jpg" alt="The Hangover">
+                    <div class="movie-info"><h3>The Hangover</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Hangover</strong><br>
+                        Genre: Comedy<br>
+                        Year: 2009<br>
+                        Rating: R<br>
+                        Duration: 1h 40m<br>
+                        <span>Three buddies wake up from a bachelor party in Las Vegas, with no memory of the previous night.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" alt="Toy Story 4">
+                    <div class="movie-info"><h3>Toy Story 4</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Toy Story 4</strong><br>
+                        Genre: Animation/Comedy<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 1h 40m<br>
+                        <span>Woody, Buzz, and the gang embark on a road trip adventure with new toy Forky.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/3P52oz9HPQWxcwHOwxtyrVV1LKi.jpg" alt="Deadpool">
+                    <div class="movie-info"><h3>Deadpool</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Deadpool</strong><br>
+                        Genre: Comedy/Action<br>
+                        Year: 2016<br>
+                        Rating: R<br>
+                        Duration: 1h 48m<br>
+                        <span>A wisecracking mercenary gets experimented on and becomes immortal but ugly, and sets out to track down the man who ruined his looks.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.slantmagazine.com/wp-content/uploads/2018/04/paddington2br.jpg" alt="Paddington 2">
+                    <div class="movie-info"><h3>Paddington 2</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Paddington 2</strong><br>
+                        Genre: Comedy/Family<br>
+                        Year: 2017<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Paddington, now happily settled with the Brown family, picks up a series of odd jobs to buy the perfect present for Aunt Lucy's 100th birthday.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Horror -->
+        <section class="movie-row">
+            <h2>Horror</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/08/a-quiet-place-franchise-poster.jpg" alt="A Quiet Place">
+                    <div class="movie-info"><h3>A Quiet Place</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>A Quiet Place</strong><br>
+                        Genre: Horror<br>
+                        Year: 2018<br>
+                        Rating: PG-13<br>
+                        Duration: 1h 30m<br>
+                        <span>In a post-apocalyptic world, a family is forced to live in silence while hiding from monsters with ultra-sensitive hearing.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg" alt="Get Out">
+                        <div class="movie-info"><h3>Get Out</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Get Out</strong><br>
+                            Genre: Horror<br>
+                            Year: 2017<br>
+                            Rating: R<br>
+                            Duration: 1h 44m<br>
+                            <span>A young African-American visits his white girlfriend's parents for the weekend and uncovers disturbing secrets.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://w0.peakpx.com/wallpaper/753/867/HD-wallpaper-stephen-kings-it-2017-king-movie-pennywise.jpg" alt="It">
+                    <div class="movie-info"><h3>It</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>It</strong><br>
+                        Genre: Horror<br>
+                        Year: 2017<br>
+                        Rating: R<br>
+                        Duration: 2h 15m<br>
+                        <span>In the town of Derry, Maine, seven children come face to face with life problems, bullies, and a monster that takes the shape of a clown.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjAzMTI1MjMyN15BMl5BanBnXkFtZTgwNzU5MTE2NjM@._V1_.jpg" alt="Bird Box">
+                    <div class="movie-info"><h3>Bird Box</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Bird Box</strong><br>
+                        Genre: Horror<br>
+                        Year: 2018<br>
+                        Rating: R<br>
+                        Duration: 2h 4m<br>
+                        <span>Five years after an ominous unseen presence drives most of society to suicide, a mother and her two children make a desperate bid to reach safety.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/original/28lLO7xwhZyztc27ASMXdaoy2mI.jpg" alt="The Conjuring">
+                    <div class="movie-info"><h3>The Conjuring</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Conjuring</strong><br>
+                        Genre: Horror<br>
+                        Year: 2013<br>
+                        Rating: R<br>
+                        Duration: 1h 52m<br>
+                        <span>Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/fgsHxz21B27hOOqQBiw9L6yWcM7.jpg" alt="The Nun">
+                    <div class="movie-info"><h3>The Nun</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Nun</strong><br>
+                        Genre: Horror<br>
+                        Year: 2018<br>
+                        Rating: R<br>
+                        Duration: 1h 36m<br>
+                        <span>A priest and a novice are sent by the Vatican to investigate the death of a young nun in Romania.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Sci-Fi -->
+        <section class="movie-row">
+            <h2>Sci-Fi</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/k68nPLbIST6NP96JmTxmZijEvCA.jpg" alt="Tenet">
+                    <div class="movie-info"><h3>Tenet</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Tenet</strong><br>
+                        Genre: Sci-Fi<br>
+                        Year: 2020<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 30m<br>
+                        <span>A secret agent embarks on a dangerous, time-bending mission to prevent the start of World War III.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg" alt="Interstellar">
+                        <div class="movie-info"><h3>Interstellar</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Interstellar</strong><br>
+                            Genre: Sci-Fi<br>
+                            Year: 2014<br>
+                            Rating: PG-13<br>
+                            Duration: 2h 49m<br>
+                            <span>A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Inception">
+                    <div class="movie-info"><h3>Inception</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Inception</strong><br>
+                        Genre: Sci-Fi<br>
+                        Year: 2010<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 28m<br>
+                        <span>A thief who enters the dreams of others must perform inception to plant an idea in a target's mind.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg" alt="Incredibles 2">
+                    <div class="movie-info"><h3>Incredibles 2</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Incredibles 2</strong><br>
+                        Genre: Sci-Fi/Animation<br>
+                        Year: 2018<br>
+                        Rating: PG<br>
+                        Duration: 1h 58m<br>
+                        <span>Helen is called on to lead a campaign to bring Supers back, while Bob navigates the day-to-day heroics of family life.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers: Infinity War">
+                    <div class="movie-info"><h3>Avengers: Infinity War</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Avengers: Infinity War</strong><br>
+                        Genre: Sci-Fi/Action<br>
+                        Year: 2018<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 29m<br>
+                        <span>The Avengers and their allies must be willing to sacrifice all in an attempt to defeat Thanos.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.themoviedb.org/t/p/original/7M8M2zP8BEuwtd8Z773nDGtdq9p.jpg" alt="Ready Player One">
+                    <div class="movie-info"><h3>Ready Player One</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Ready Player One</strong><br>
+                        Genre: Sci-Fi/Adventure<br>
+                        Year: 2018<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 20m<br>
+                        <span>In a dystopian future, people escape into the OASIS virtual reality, where a young man joins a contest to win control of the system.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Romance -->
+        <section class="movie-row">
+            <h2>Romance</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2019/08/Marriage-Story-Adam-Driver-poster.jpg" alt="Marriage Story">
+                    <div class="movie-info"><h3>Marriage Story</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Marriage Story</strong><br>
+                        Genre: Romance/Drama<br>
+                        Year: 2019<br>
+                        Rating: R<br>
+                        Duration: 2h 17m<br>
+                        <span>An incisive and compassionate portrait of a marriage breaking up and a family staying together.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg" alt="La La Land">
+                        <div class="movie-info"><h3>La La Land</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>La La Land</strong><br>
+                            Genre: Romance/Musical<br>
+                            Year: 2016<br>
+                            Rating: PG-13<br>
+                            Duration: 2h 8m<br>
+                            <span>A jazz musician and an aspiring actress fall in love in Los Angeles.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" alt="Toy Story 4">
+                    <div class="movie-info"><h3>Toy Story 4</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Toy Story 4</strong><br>
+                        Genre: Romance/Animation<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 1h 40m<br>
+                        <span>Woody, Buzz, and the gang embark on a road trip adventure with new toy Forky.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.slantmagazine.com/wp-content/uploads/2018/04/paddington2br.jpg" alt="Paddington 2">
+                    <div class="movie-info"><h3>Paddington 2</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Paddington 2</strong><br>
+                        Genre: Romance/Family<br>
+                        Year: 2017<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Paddington, now happily settled with the Brown family, picks up a series of odd jobs to buy the perfect present for Aunt Lucy's 100th birthday.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/pjeMs3yqRmFL3giJy4PMXWZTTPa.jpg" alt="Frozen II">
+                    <div class="movie-info"><h3>Frozen II</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Frozen II</strong><br>
+                        Genre: Romance/Animation<br>
+                        Year: 2019<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Elsa, Anna, Kristoff, and Olaf set out on a journey to discover the origin of Elsa's powers.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg" alt="Onward">
+                    <div class="movie-info"><h3>Onward</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Onward</strong><br>
+                        Genre: Romance/Animation<br>
+                        Year: 2020<br>
+                        Rating: PG<br>
+                        Duration: 1h 42m<br>
+                        <span>Two teenage elf brothers embark on a quest to discover if there is still magic left in their world.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Documentary -->
+        <section class="movie-row">
+            <h2>Documentary</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://superstarsbio.com/wp-content/uploads/2020/11/Our-Planet-poster-1037x1536.jpg" alt="Our Planet">
+                    <div class="movie-info"><h3>Our Planet</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Our Planet</strong><br>
+                        Genre: Documentary<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 8 episodes<br>
+                        <span>Documentary series focusing on the breadth of the diversity of habitats around the world.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://www.cardiff-times.co.uk/wp-content/uploads/2018/10/free-solo-poster.jpg" alt="Free Solo">
+                        <div class="movie-info"><h3>Free Solo</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Free Solo</strong><br>
+                            Genre: Documentary<br>
+                            Year: 2018<br>
+                            Rating: PG-13<br>
+                            Duration: 1h 40m<br>
+                            <span>Alex Honnold attempts to become the first person to free solo climb El Capitan.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/2/27/Social_dilemma_xlg.jpg" alt="The Social Dilemma">
+                    <div class="movie-info"><h3>The Social Dilemma</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Social Dilemma</strong><br>
+                        Genre: Documentary<br>
+                        Year: 2020<br>
+                        Rating: PG-13<br>
+                        Duration: 1h 34m<br>
+                        <span>Explores the dangerous human impact of social networking, with tech experts sounding the alarm on their own creations.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://thecolgatemaroonnews.com/wp-content/uploads/2021/11/My_Octopus_Teacher-900x900.jpg" alt="My Octopus Teacher">
+                    <div class="movie-info"><h3>My Octopus Teacher</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>My Octopus Teacher</strong><br>
+                        Genre: Documentary<br>
+                        Year: 2020<br>
+                        Rating: G<br>
+                        Duration: 1h 25m<br>
+                        <span>A filmmaker forges an unusual friendship with an octopus living in a South African kelp forest.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://i.pinimg.com/originals/76/54/9c/76549c33874be710387927a3fa458388.jpg" alt="The Last Dance">
+                    <div class="movie-info"><h3>The Last Dance</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>The Last Dance</strong><br>
+                        Genre: Documentary<br>
+                        Year: 2020<br>
+                        Rating: TV-MA<br>
+                        Duration: 10 episodes<br>
+                        <span>Chronicles Michael Jordan and the 1990s Chicago Bulls, with unaired footage from an unforgettable 1997-98 season.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.cultura.id/wp-content/uploads/2020/06/Jiro-Dreams-of-Sushi-727x1024.jpg" alt="Jiro Dreams of Sushi">
+                    <div class="movie-info"><h3>Jiro Dreams of Sushi</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Jiro Dreams of Sushi</strong><br>
+                        Genre: Documentary<br>
+                        Year: 2011<br>
+                        Rating: G<br>
+                        Duration: 1h 21m<br>
+                        <span>A documentary on 85-year-old sushi master Jiro Ono, his renowned Tokyo restaurant, and his relationship with his son and eventual heir.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Adventure -->
+        <section class="movie-row">
+            <h2>Adventure</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://webcache.elisaviihde.fi/images/elisa/7/8/29287/29287-1-cover-fi-1583149325.jpg" alt="Jumanji: The Next Level">
+                    <div class="movie-info"><h3>Jumanji: The Next Level</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Jumanji: The Next Level</strong><br>
+                        Genre: Adventure<br>
+                        Year: 2019<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 3m<br>
+                        <span>The gang returns to Jumanji to rescue one of their own and face new challenges.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://images-na.ssl-images-amazon.com/images/S/pv-target-images/9641a8267fe03c280be470b1a2a343a1d3c11e601aa4966b6dc1794729abf21e._RI_TTW_.jpg" alt="The Revenant">
+                        <div class="movie-info"><h3>The Revenant</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>The Revenant</strong><br>
+                            Genre: Adventure/Drama<br>
+                            Year: 2015<br>
+                            Rating: R<br>
+                            Duration: 2h 36m<br>
+                            <span>Frontiersman Hugh Glass fights for survival after being mauled by a bear and left for dead.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers: Infinity War">
+                    <div class="movie-info"><h3>Avengers: Infinity War</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Avengers: Infinity War</strong><br>
+                        Genre: Adventure/Sci-Fi<br>
+                        Year: 2018<br>
+                        Rating: PG-13<br>
+                        Duration: 2h 29m<br>
+                        <span>The Avengers and their allies must be willing to sacrifice all in an attempt to defeat Thanos.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/aKx1ARwG55zZ0GpRvU2WrGrCG9o.jpg" alt="Mulan">
+                    <div class="movie-info"><h3>Mulan</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Mulan</strong><br>
+                        Genre: Adventure/Action<br>
+                        Year: 2020<br>
+                        Rating: PG-13<br>
+                        Duration: 1h 55m<br>
+                        <span>A young Chinese maiden disguises herself as a male warrior in order to save her father.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" alt="Toy Story 4">
+                    <div class="movie-info"><h3>Toy Story 4</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Toy Story 4</strong><br>
+                        Genre: Adventure/Animation<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 1h 40m<br>
+                        <span>Woody, Buzz, and the gang embark on a road trip adventure with new toy Forky.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg" alt="Onward">
+                    <div class="movie-info"><h3>Onward</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Onward</strong><br>
+                        Genre: Adventure/Animation<br>
+                        Year: 2020<br>
+                        Rating: PG<br>
+                        Duration: 1h 42m<br>
+                        <span>Two teenage elf brothers embark on a quest to discover if there is still magic left in their world.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Movie Genres: Family -->
+        <section class="movie-row">
+            <h2>Family</h2>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" alt="Toy Story 4">
+                    <div class="movie-info"><h3>Toy Story 4</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Toy Story 4</strong><br>
+                        Genre: Family/Animation<br>
+                        Year: 2019<br>
+                        Rating: G<br>
+                        Duration: 1h 40m<br>
+                        <span>Woody, Buzz, and the gang embark on a road trip adventure with new toy Forky.</span>
+                    </div>
+                </div>
+                    <div class="movie-card">
+                        <img src="https://th.bing.com/th/id/R.185b0aec0f02aaf9f51b45522ab17bb6?rik=hJplu2QYRkomMA&riu=http%3a%2f%2fhdqwalls.com%2fwallpapers%2fpaddington.jpg&ehk=PDUCEgeZVknw26RZyQ5MYv4HzKRIDsl21uiYi0%2fq0Fc%3d&risl=&pid=ImgRaw&r=0" alt="Paddington">
+                        <div class="movie-info"><h3>Paddington</h3></div>
+                        <div class="movie-hover-info">
+                            <strong>Paddington</strong><br>
+                            Genre: Family/Comedy<br>
+                            Year: 2014<br>
+                            Rating: PG<br>
+                            Duration: 1h 35m<br>
+                            <span>A young Peruvian bear travels to London in search of a home and finds a family.</span>
+                        </div>
+                    </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/pjeMs3yqRmFL3giJy4PMXWZTTPa.jpg" alt="Frozen II">
+                    <div class="movie-info"><h3>Frozen II</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Frozen II</strong><br>
+                        Genre: Family/Animation<br>
+                        Year: 2019<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Elsa, Anna, Kristoff, and Olaf set out on a journey to discover the origin of Elsa's powers.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://www.slantmagazine.com/wp-content/uploads/2018/04/paddington2br.jpg" alt="Paddington 2">
+                    <div class="movie-info"><h3>Paddington 2</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Paddington 2</strong><br>
+                        Genre: Family/Comedy<br>
+                        Year: 2017<br>
+                        Rating: PG<br>
+                        Duration: 1h 43m<br>
+                        <span>Paddington, now happily settled with the Brown family, picks up a series of odd jobs to buy the perfect present for Aunt Lucy's 100th birthday.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg" alt="Onward">
+                    <div class="movie-info"><h3>Onward</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Onward</strong><br>
+                        Genre: Family/Animation<br>
+                        Year: 2020<br>
+                        Rating: PG<br>
+                        Duration: 1h 42m<br>
+                        <span>Two teenage elf brothers embark on a quest to discover if there is still magic left in their world.</span>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://specials-images.forbesimg.com/imageserve/60103c70a5763a98b912348a/960x0.jpg?fit=scale" alt="Raya and the Last Dragon">
+                    <div class="movie-info"><h3>Raya and the Last Dragon</h3></div>
+                    <div class="movie-hover-info">
+                        <strong>Raya and the Last Dragon</strong><br>
+                        Genre: Family/Animation<br>
+                        Year: 2021<br>
+                        Rating: PG<br>
+                        Duration: 1h 47m<br>
+                        <span>Raya, a fearless and hopeful warrior, must find the last dragon to save her divided kingdom.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <ul class="footer-links">
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Corporate Information</a></li>
+            </ul>
+            <p>&copy; 2025 Sanflix. Made with &hearts; for demo purposes.</p>
+        </div>
+    <div class="made-by">Made by Sanjukta</div>
+    </footer>
+</body>
+</html>
